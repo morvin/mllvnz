@@ -8869,5 +8869,66 @@
       ],
       "aggiornato": "2026-10-23"
     }
+  },
+  {
+    "id": 110,
+    "title": "Grandi Scoperte - Parole Intrecciate (Vol. 145)",
+    "date": "2026-11-20",
+    "image": "image/grandi-scoperte-vol145.jpg",
+    "url": "https://www.amazon.it/dp/B0HSBZ99KC",
+    "alt": "Copertina di 'Grandi Scoperte': Saturno, un microscopio in ottone, la doppia elica del DNA, la Stele di Rosetta e ingranaggi attorno a una griglia di parole intrecciate.",
+    "caption": "Apri la scheda su Amazon",
+    "description": "80 schemi tematici di parole intrecciate sulle grandi scoperte dell'umanità: archeologia, cosmo, vita e medicina, fisica e chimica. Stampa a caratteri grandi con disegni da colorare e labirinti bonus.",
+    "publisher": "La Quercia Edizioni",
+    "lang": "it",
+    "type": "Parole intrecciate",
+    "category": "Scienza",
+    "famiglia": "Libri",
+    "amazon": {
+      "titolo": "Grandi Scoperte Parole Intrecciate: Vol. 145: 80 Schemi Tematici e Curiosità su Archeologia, Cosmo, Medicina e Fisica · Stampa a Caratteri Grandi (Large Print)",
+      "autori": [
+        "La Quercia Edizioni"
+      ],
+      "formato": "Copertina flessibile",
+      "pagine": 126,
+      "dimensioni": "21,6 × 0,7 × 27,9 cm",
+      "descrizione": [
+        {
+          "h": "Dalla Stele di Rosetta al Bosone di Higgs: allena la mente con le 80 scoperte che hanno cambiato la storia!"
+        },
+        {
+          "p": "Pensato per chi ama i passatempi intelligenti lontano dagli schermi, Grandi Scoperte Parole Intrecciate (Vol. 145) unisce il piacere rilassante dell'enigmistica a 80 schede tematiche ricche di date, protagonisti e note storiche."
+        },
+        {
+          "h": "Un percorso completo in 4 grandi capitoli:"
+        },
+        {
+          "ul": [
+            "Archeologia e Tesori Perduti: Stele di Rosetta, Pompei, Tutankhamon, Troia, Machu Picchu, Esercito di Terracotta, Göbekli Tepe e Bronzi di Riace.",
+            "I Segreti del Cosmo e della Terra: Copernico, Galileo, Newton, Buchi Neri, Esopianeti, Onde Gravitazionali, Dinosauri e Acqua su Marte.",
+            "La Vita, il Corpo e la Medicina: Circolazione del sangue, Cellula, Darwin, Mendel, DNA, Insulina, Neuroni Specchio, Microbioma e CRISPR.",
+            "Fisica, Chimica e Materia Invisibile: Tavola Periodica, Marie Curie, Relatività, Fisica Quantistica, Antimateria, Bosone di Higgs e Grafene."
+          ]
+        },
+        {
+          "p": "80 schemi a caratteri grandi (Large Print), bonus disegni da colorare e labirinti inclusi, soluzioni complete in fondo al volume."
+        }
+      ],
+      "aggiornato": "2026-11-20"
+    },
+    "galleria": [
+      {
+        "src": "image/galleria/110/01_header.jpg",
+        "alt": "La copertina di 'Grandi Scoperte - Parole Intrecciate' accanto ai punti forti: 80 puzzle a tema con curiosità, stampa a caratteri grandi, disegni da colorare e labirinti, soluzioni complete."
+      },
+      {
+        "src": "image/galleria/110/02_puzzle.jpg",
+        "alt": "Due schemi affiancati, La Stele di Rosetta e Pompei ed Ercolano, ognuno con la sua scheda storica sopra la griglia."
+      },
+      {
+        "src": "image/galleria/110/03_dentro_il_libro.jpg",
+        "alt": "Quattro pagine interne: l'indice della Sezione 1, un labirinto, un disegno da colorare della Stele di Rosetta e le soluzioni."
+      }
+    ]
   }
 ]
