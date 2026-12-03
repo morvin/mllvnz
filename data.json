@@ -8930,5 +8930,87 @@
         "alt": "Quattro pagine interne: l'indice della Sezione 1, un labirinto, un disegno da colorare della Stele di Rosetta e le soluzioni."
       }
     ]
+  },
+  {
+    "id": 111,
+    "title": "Grandi Incognite - Parole Intrecciate (Vol. 146)",
+    "date": "2026-11-28",
+    "image": "image/grandi-incognite-vol146.jpg",
+    "url": "https://www.amazon.it/dp/B0HT66735Y",
+    "alt": "Copertina di 'Grandi Incognite Parole Intrecciate (Vol. 146)': buchi neri, formule matematiche, Manoscritto Voynich e misteri della scienza.",
+    "caption": "Apri la scheda su Amazon",
+    "description": "80 schemi tematici di parole intrecciate sui grandi misteri irrisolti della scienza, della matematica, della mente e della storia. Stampa Large Print con disegni da colorare, labirinti bonus e soluzioni complete.",
+    "publisher": "La Quercia Edizioni",
+    "lang": "it",
+    "type": "Parole intrecciate",
+    "category": "Scienza",
+    "famiglia": "Libri",
+    "amazon": {
+      "titolo": "Grandi Incognite Parole Intrecciate (Vol. 146): 80 Schemi Large Print sui Misteri del Cosmo, Matematica, Mente e Storia",
+      "autori": [
+        "La Quercia Edizioni"
+      ],
+      "formato": "Copertina flessibile",
+      "pagine": 126,
+      "dimensioni": "21,6 × 0,7 × 27,9 cm",
+      "aggiornato": "2026-12-04"
+    },
+    "galleria": [
+      {
+        "src": "image/galleria/111/01.jpg",
+        "alt": "Anteprima interna 1"
+      },
+      {
+        "src": "image/galleria/111/02.jpg",
+        "alt": "Anteprima interna 2"
+      },
+      {
+        "src": "image/galleria/111/03.jpg",
+        "alt": "Anteprima interna 3"
+      }
+    ]
+  },
+  {
+    "id": 112,
+    "title": "Sfida Crucipuzzle — 200 Enigmi Misti (6×9\")",
+    "date": "2026-11-29",
+    "image": "image/sfida-crucipuzzle-200.jpg",
+    "url": "https://www.amazon.it/dp/B0HT77VYD6",
+    "alt": "Copertina di 'Sfida Crucipuzzle — 200 Enigmi Misti': volume formato 6×9 pollici da 240 pagine con 5 modalità di gioco.",
+    "caption": "Apri la scheda su Amazon",
+    "description": "200 crucipuzzle misti in formato tascabile 6×9\" (240 pagine): Classico, Frase Segreta, Caccia all'Intruso, Indizi e Serpente 90°, con soluzioni complete in fondo al volume.",
+    "publisher": "La Quercia Edizioni",
+    "lang": "it",
+    "type": "Parole intrecciate",
+    "category": "Enigmistica",
+    "famiglia": "Libri",
+    "amazon": {
+      "titolo": "Sfida Crucipuzzle: 200 Enigmi Misti in 5 Modalità di Gioco (Classico, Frase Segreta, Caccia all'Intruso, Indizi e Snodato 90°)",
+      "autori": [
+        "La Quercia Edizioni"
+      ],
+      "formato": "Copertina flessibile",
+      "pagine": 240,
+      "dimensioni": "15,24 × 1,4 × 22,86 cm",
+      "aggiornato": "2026-12-04"
+    },
+    "galleria": [
+      {
+        "src": "image/galleria/112/01.jpg",
+        "alt": "Anteprima interna 1"
+      },
+      {
+        "src": "image/galleria/112/02.jpg",
+        "alt": "Anteprima interna 2"
+      },
+      {
+        "src": "image/galleria/112/03.jpg",
+        "alt": "Anteprima interna 3"
+      },
+      {
+        "src": "image/galleria/112/04.jpg",
+        "alt": "Anteprima interna 4"
+      }
+    ]
   }
 ]
