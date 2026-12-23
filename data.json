@@ -9012,5 +9012,347 @@
         "alt": "Anteprima interna 4"
       }
     ]
+  },
+  {
+    "id": 113,
+    "title": "80 Grandi Scoperte",
+    "date": "2026-12-03",
+    "image": "image/80-grandi-scoperte.jpg",
+    "url": "https://www.amazon.it/dp/B0HTS9L9ZL",
+    "alt": "Copertina di 80 Grandi Scoperte (MLLVNZ Press): 80 capitoli per esplorare la storia, la scienza e il genio umano con quiz per ogni sezione.",
+    "caption": "Apri la scheda su Amazon",
+    "description": "Dalla Stele di Rosetta al Bosone di Higgs, dalla Tomba di Tutankhamon alla doppia elica del DNA: 80 capitoli agili da 2 minuti, box «Lo sapevi che?», illustrazioni storiche in Pubblico Dominio e 40 quiz con soluzioni spiegate. Per ragazzi curiosi e adulti.",
+    "publisher": "MLLVNZ Press",
+    "lang": "it",
+    "type": "Libro",
+    "category": "Scienza",
+    "famiglia": "Libri",
+    "scheda": [
+      [
+        "Collana",
+        "Cultura & Meraviglia · Vol. 1"
+      ],
+      [
+        "Formato",
+        "Cartaceo 6×9\" (102 pp.) + eBook Kindle (KDP Select)"
+      ],
+      [
+        "Contenuti",
+        "4 capitoli · 80 scoperte · 40 quiz con soluzioni"
+      ]
+    ],
+    "amazon": {
+      "titolo": "80 Grandi Scoperte: 80 Capitoli per esplorare la storia, la scienza e il genio umano con Quiz per ogni sezione — Per ragazzi curiosi e adulti",
+      "autori": [
+        "MLLVNZ Press"
+      ],
+      "formato": "Copertina flessibile",
+      "prezzo": "10,58 €",
+      "pagine": 102,
+      "dimensioni": "15,24 × 0,6 × 22,86 cm",
+      "serie": {
+        "nome": "Cultura & Meraviglia",
+        "numero": 1,
+        "di": 4
+      },
+      "formati": [
+        {
+          "formato": "eBook Kindle",
+          "asin": "B0HTKHCB6T",
+          "prezzo": "4,99 €"
+        },
+        {
+          "formato": "Copertina flessibile",
+          "asin": "B0HTS9L9ZL",
+          "prezzo": "10,58 €"
+        }
+      ],
+      "aggiornato": "2026-12-23"
+    }
+  },
+  {
+    "id": 114,
+    "title": "80 Grandi Esplorazioni",
+    "date": "2026-12-04",
+    "image": "image/80-grandi-esplorazioni.jpg",
+    "url": "https://www.amazon.it/dp/B0HTWZHKT7",
+    "alt": "Copertina di 80 Grandi Esplorazioni (MLLVNZ Press): 80 capitoli per esplorare il mondo, gli oceani e lo spazio con quiz per ogni sezione.",
+    "caption": "Apri la scheda su Amazon",
+    "description": "Dalle caravelle di Colombo a Magellano, dalla corsa al Polo Sud all'Everest, dalla Via della Seta alla Fossa delle Marianne e all'Apollo 11: 80 grandi spedizioni raccontate con curiosità storiche, mappe e fotografie d'archivio e 40 quiz con soluzioni.",
+    "publisher": "MLLVNZ Press",
+    "lang": "it",
+    "type": "Libro",
+    "category": "Storia e nostalgia",
+    "famiglia": "Libri",
+    "scheda": [
+      [
+        "Collana",
+        "Cultura & Meraviglia · Vol. 2"
+      ],
+      [
+        "Formato",
+        "Cartaceo 6×9\" (106 pp.) + eBook Kindle (KDP Select)"
+      ],
+      [
+        "Contenuti",
+        "4 capitoli · 80 esplorazioni · 40 quiz con soluzioni"
+      ]
+    ],
+    "amazon": {
+      "titolo": "80 Grandi Esplorazioni: 80 Capitoli per esplorare il mondo, gli oceani e lo spazio con Quiz per ogni sezione — Per ragazzi curiosi e adulti",
+      "autori": [
+        "MLLVNZ Press"
+      ],
+      "formato": "Copertina flessibile",
+      "prezzo": "10,87 €",
+      "pagine": 106,
+      "dimensioni": "15,24 × 0,6 × 22,86 cm",
+      "serie": {
+        "nome": "Cultura & Meraviglia",
+        "numero": 2,
+        "di": 4
+      },
+      "formati": [
+        {
+          "formato": "eBook Kindle",
+          "asin": "B0HTKH9T7T",
+          "prezzo": "3,99 €"
+        },
+        {
+          "formato": "Copertina flessibile",
+          "asin": "B0HTWZHKT7",
+          "prezzo": "10,87 €"
+        }
+      ],
+      "aggiornato": "2026-12-23"
+    }
+  },
+  {
+    "id": 115,
+    "title": "80 Grandi Invenzioni",
+    "date": "2026-12-06",
+    "image": "image/80-grandi-invenzioni.jpg",
+    "url": "https://www.amazon.it/dp/B0HV2SBGR5",
+    "alt": "Copertina di 80 Grandi Invenzioni (MLLVNZ Press): 80 capitoli per esplorare la storia, la scienza e il genio umano con quiz per ogni sezione.",
+    "caption": "Apri la scheda su Amazon",
+    "description": "Dalla ruota al microprocessore, dalla stampa di Gutenberg al volo dei fratelli Wright, dalla lampadina di Edison all'intelligenza artificiale: 80 invenzioni che hanno costruito il mondo moderno, con curiosità, brevetti storici e 40 quiz con soluzioni.",
+    "publisher": "MLLVNZ Press",
+    "lang": "it",
+    "type": "Libro",
+    "category": "Scienza",
+    "famiglia": "Libri",
+    "scheda": [
+      [
+        "Collana",
+        "Cultura & Meraviglia · Vol. 3"
+      ],
+      [
+        "Formato",
+        "Cartaceo 6×9\" (108 pp.) + eBook Kindle (KDP Select)"
+      ],
+      [
+        "Contenuti",
+        "4 capitoli · 80 invenzioni · 40 quiz con soluzioni"
+      ]
+    ],
+    "amazon": {
+      "titolo": "80 Grandi Invenzioni: 80 Capitoli per esplorare la storia, la scienza e il genio umano con Quiz per ogni sezione — Per ragazzi curiosi e adulti",
+      "autori": [
+        "MLLVNZ Press"
+      ],
+      "formato": "Copertina flessibile",
+      "prezzo": "10,58 €",
+      "pagine": 108,
+      "dimensioni": "15,24 × 0,6 × 22,86 cm",
+      "serie": {
+        "nome": "Cultura & Meraviglia",
+        "numero": 3,
+        "di": 4
+      },
+      "formati": [
+        {
+          "formato": "eBook Kindle",
+          "asin": "B0HV27V4MS",
+          "prezzo": "3,99 €"
+        },
+        {
+          "formato": "Copertina flessibile",
+          "asin": "B0HV2SBGR5",
+          "prezzo": "10,58 €"
+        }
+      ],
+      "aggiornato": "2026-12-23"
+    }
+  },
+  {
+    "id": 116,
+    "title": "100 Grandi Incognite e Ricerche di Frontiera",
+    "date": "2026-12-06",
+    "image": "image/100-grandi-incognite.jpg",
+    "url": "https://www.amazon.it/dp/B0HV2ZNWC3",
+    "alt": "Copertina di 100 Grandi Incognite e Ricerche di Frontiera (MLLVNZ Press): 100 capitoli tra misteri della scienza, enigmi e ricerche di frontiera con 50 quiz.",
+    "caption": "Apri la scheda su Amazon",
+    "description": "Dalla Materia Oscura all'Ipotesi di Riemann, dal mistero della coscienza al Manoscritto Voynich fino alla fusione nucleare e ai computer quantistici: 100 domande aperte e ricerche di frontiera con formule spiegate in modo semplice, tavole storiche NASA e 50 quiz.",
+    "publisher": "MLLVNZ Press",
+    "lang": "it",
+    "type": "Libro",
+    "category": "Scienza",
+    "famiglia": "Libri",
+    "scheda": [
+      [
+        "Collana",
+        "Cultura & Meraviglia · Vol. 4"
+      ],
+      [
+        "Formato",
+        "Cartaceo 6×9\" (128 pp.) + eBook Kindle (KDP Select)"
+      ],
+      [
+        "Contenuti",
+        "5 capitoli · 100 incognite · 50 quiz con soluzioni"
+      ]
+    ],
+    "amazon": {
+      "titolo": "100 Grandi Incognite e Ricerche di Frontiera: 100 Capitoli tra misteri della scienza, enigmi e ricerche di frontiera con 50 Quiz — Per ragazzi curiosi e adulti",
+      "autori": [
+        "MLLVNZ Press"
+      ],
+      "formato": "Copertina flessibile",
+      "prezzo": "10,56 €",
+      "pagine": 128,
+      "dimensioni": "15,24 × 0,7 × 22,86 cm",
+      "serie": {
+        "nome": "Cultura & Meraviglia",
+        "numero": 4,
+        "di": 4
+      },
+      "formati": [
+        {
+          "formato": "eBook Kindle",
+          "asin": "B0HTZSP62D",
+          "prezzo": "3,99 €"
+        },
+        {
+          "formato": "Copertina flessibile",
+          "asin": "B0HV2ZNWC3",
+          "prezzo": "10,56 €"
+        }
+      ],
+      "aggiornato": "2026-12-23"
+    }
+  },
+  {
+    "id": 117,
+    "title": "80 Great Discoveries (English Edition)",
+    "date": "2026-12-21",
+    "image": "image/80-great-discoveries-en.jpg",
+    "url": "https://www.amazon.com/dp/B0HX4WJ3G6",
+    "alt": "Cover of 80 Great Discoveries (MLLVNZ Press): 80 chapters to explore history, science, and human genius with quizzes in every section.",
+    "caption": "View on Amazon",
+    "description": "From the Rosetta Stone to the Higgs Boson, from Tutankhamun's Tomb to the double helix of DNA: 80 bite-sized chapters, «Did You Know?» boxes, 16 Public Domain historical illustrations, and 40 multiple-choice quizzes with explained answers.",
+    "publisher": "MLLVNZ Press",
+    "lang": "en",
+    "type": "Libro",
+    "category": "Scienza",
+    "famiglia": "Libri",
+    "scheda": [
+      [
+        "Series",
+        "Culture & Wonder · Book 1 (English Edition)"
+      ],
+      [
+        "Format",
+        "Paperback 6×9\" (108 pp.) + Kindle eBook (KDP Select)"
+      ],
+      [
+        "Contents",
+        "4 chapters · 80 discoveries · 16 archival plates · 40 quizzes"
+      ]
+    ],
+    "amazon": {
+      "titolo": "80 Great Discoveries: 80 Chapters to Explore History, Science, and Human Genius with Quizzes in Every Section — For Curious Kids and Adults",
+      "autori": [
+        "MLLVNZ Press"
+      ],
+      "formato": "Paperback",
+      "prezzo": ".00",
+      "pagine": 108,
+      "dimensioni": "6 × 0.25 × 9 in",
+      "serie": {
+        "nome": "Culture & Wonder",
+        "numero": 1,
+        "di": 4
+      },
+      "formati": [
+        {
+          "formato": "Kindle eBook",
+          "asin": "B0HX4P7XHR",
+          "prezzo": ".99"
+        },
+        {
+          "formato": "Paperback",
+          "asin": "B0HX4WJ3G6",
+          "prezzo": ".00"
+        }
+      ],
+      "aggiornato": "2026-12-23"
+    }
+  },
+  {
+    "id": 118,
+    "title": "80 Great Explorations (English Edition)",
+    "date": "2026-12-21",
+    "image": "image/80-great-explorations-en.jpg",
+    "url": "https://www.amazon.com/dp/B0HX5L1L3Q",
+    "alt": "Cover of 80 Great Explorations (MLLVNZ Press): 80 chapters to explore the world, the oceans, and space with quizzes in every section.",
+    "caption": "View on Amazon",
+    "description": "From Christopher Columbus's caravels to Magellan's circumnavigation, from the South Pole and Mount Everest to the Silk Road, the Mariana Trench, and Apollo 11: 80 epic journeys, 16 Public Domain plates, and 40 interactive quizzes.",
+    "publisher": "MLLVNZ Press",
+    "lang": "en",
+    "type": "Libro",
+    "category": "Storia e nostalgia",
+    "famiglia": "Libri",
+    "scheda": [
+      [
+        "Series",
+        "Culture & Wonder · Book 2 (English Edition)"
+      ],
+      [
+        "Format",
+        "Paperback 6×9\" (108 pp.) + Kindle eBook"
+      ],
+      [
+        "Contents",
+        "4 chapters · 80 explorations · 16 archival plates · 40 quizzes"
+      ]
+    ],
+    "amazon": {
+      "titolo": "80 Great Explorations: 80 Chapters to Explore the World, the Oceans, and Space with Quizzes in Every Section — For Curious Kids and Adults",
+      "autori": [
+        "MLLVNZ Press"
+      ],
+      "formato": "Paperback",
+      "prezzo": ".99",
+      "pagine": 108,
+      "dimensioni": "6 × 0.25 × 9 in",
+      "serie": {
+        "nome": "Culture & Wonder",
+        "numero": 2,
+        "di": 4
+      },
+      "formati": [
+        {
+          "formato": "Kindle eBook",
+          "asin": "B0HX5WNYV6",
+          "prezzo": ".99"
+        },
+        {
+          "formato": "Paperback",
+          "asin": "B0HX5L1L3Q",
+          "prezzo": ".99"
+        }
+      ],
+      "aggiornato": "2026-12-23"
+    }
   }
 ]
